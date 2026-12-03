@@ -21,7 +21,10 @@ jobs:
 
       - name: Configurer Gradle (cache inclus)
         uses: gradle/actions/setup-gradle@v4
-
+        
+      - name: Autoriser gradlew
+        run: chmod +x gradlew
+        
       - name: Tests unitaires
         run: ./gradlew test --stacktrace
 
